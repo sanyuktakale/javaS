@@ -1,9 +1,16 @@
+/*notes on var , let ,const
+There are three ways to declare variables: var, let, and const.
+
+1.const =Used for fixed values
+       and Cannot be re-declared or re-assigned.
 // const a = 10;
 //a =20;
-// console.log(a);
+// console.log(a);*/
 
- 
-
+//let and var =Used for variable values
+// Can be re-assigned
+// var= var can be re-declared and have Function scoped.
+// let=let cannot be re-declared and have Block scoped ({ }).
   var a1=100;
   let b1=200;
 
@@ -25,14 +32,14 @@ document.writeln(b1);
 
 //activity 1
 console.log("Activity 1");
-document.writeln("Activity 1"); 
-let name1="Sanyukta"; 
-let age=20;     
-let rollno="23UAM042"
-let email="sakshikale026@gmail.com";
-let undef;
-let pass=null;
-let istrue=true;
+document.writeln("Activity 1"); //types of variables
+let name1="Sanyukta"; //string
+let age=20;     //number
+let rollno="23UAM042"//string
+let email="sakshikale026@gmail.com";//string
+let undef;//undefined
+let pass=null;//null
+let istrue=true;//boolean
 
 console.log(name1);
 document.writeln(name1);
@@ -97,4 +104,9 @@ document.writeln(b2);
 
 
 //activity 6
- 
+ //create a html file (exp1.html) and link this js file and run the file in browser 
+ // and check the output in console and in browser.
+
+//activity 7
+//try to print variable values both in console and in browser using 
+//console.log() and document.writeln() 
