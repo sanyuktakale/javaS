@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LPG Saathi – Indian Rasoi Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>LPG Saathi</h1>
+        <p class="tagline">War-time gas tracker for Indian kitchen</p>
+
+        <!-- Cylinder status card -->
+        <div class="card">
+            <h2>📦 Cylinder Status</h2>
+            <div class="meter">
+                <div id="meterFill"></div>
+            </div>
+            <p id="gasDisplay"></p>
+            <button id="resetBtn" class="small-btn">🔄 New Cylinder</button>
+        </div>
+
+        <!-- Log cooking activity -->
+        <div class="card">
+            <h2>🍛 What did you cook?</h2>
+            <div class="activity-grid">
+                <button data-food="chapati" class="food-btn">🍞 Chapati / Roti</button>
+                <button data-food="dal" class="food-btn">🍲 Dal / Sambhar</button>
+                <button data-food="rice" class="food-btn">🍚 Rice / Pulao</button>
+                <button data-food="fry" class="food-btn">🍟 Fry / Pakora</button>
+                <button data-food="boil" class="food-btn">🥔 Boil (veggies/eggs)</button>
+                <button data-food="tea" class="food-btn">☕ Tea / Coffee</button>
+                <button data-food="sabzi" class="food-btn">🥘 Sabzi (curry)</button>
+                <button data-food="custom" class="food-btn custom">✏️ Custom time</button>
+            </div>
+            <div id="customTimePanel" style="display:none; margin-top: 15px;">
+                <input type="number" id="customMinutes" placeholder="Minutes used" step="5" min="1">
+                <button id="logCustomBtn">Log Custom Time</button>
+            </div>
+            <div class="input-group" style="margin-top: 15px;">
+                <label>Or enter minutes directly:</label>
+                <input type="number" id="directMinutes" placeholder="e.g., 30" step="5">
+                <button id="logDirectBtn">Log Minutes</button>
+            </div>
+        </div>
+
+        <!-- Usage stats -->
+        <div class="card">
+            <h2>📊 Last 7 days usage</h2>
+            <ul id="historyList"></ul>
+            <p><strong>Average daily:</strong> <span id="avgDisplay">—</span> kg/day</p>
+            <p><strong>Days left:</strong> <span id="daysLeft">—</span> days</p>
+        </div>
+
+        <!-- Advice -->
+        <div class="card">
+            <h2>💡 Rationing Advice</h2>
+            <div id="adviceBox" class="advice"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

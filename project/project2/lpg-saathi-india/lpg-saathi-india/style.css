@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #1e293b;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 1rem;
+    color: #f1f5f9;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #0f172a;
+    padding: 1.5rem;
+    border-radius: 32px;
+    box-shadow: 0 20px 35px rgba(0,0,0,0.4);
+}
+
+h1 {
+    font-size: 1.8rem;
+    color: #facc15;
+    text-align: center;
+}
+
+.tagline {
+    text-align: center;
+    margin-bottom: 1.2rem;
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+.card {
+    background: #1e293b;
+    border-radius: 24px;
+    padding: 1.2rem;
+    margin-bottom: 1.2rem;
+}
+
+h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0.8rem;
+    border-left: 4px solid #f97316;
+    padding-left: 0.6rem;
+}
+
+.meter {
+    background: #334155;
+    height: 25px;
+    border-radius: 25px;
+    margin: 10px 0;
+    overflow: hidden;
+}
+
+#meterFill {
+    width: 0%;
+    height: 100%;
+    background: #22c55e;
+    transition: width 0.2s;
+}
+
+#gasDisplay {
+    font-size: 1rem;
+    text-align: center;
+    margin: 5px 0;
+}
+
+.activity-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+}
+
+.food-btn {
+    background: #334155;
+    border: none;
+    padding: 8px;
+    border-radius: 40px;
+    font-size: 0.85rem;
+    color: white;
+    cursor: pointer;
+    transition: 0.1s;
+}
+
+.food-btn:hover {
+    background: #f97316;
+}
+
+.custom {
+    background: #475569;
+}
+
+.input-group {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 40px;
+    border: none;
+    background: #334155;
+    color: white;
+    text-align: center;
+}
+
+button {
+    background: #f97316;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 40px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+}
+
+.small-btn {
+    background: #475569;
+    font-size: 0.8rem;
+    padding: 5px 12px;
+    margin-top: 5px;
+}
+
+#historyList {
+    list-style: none;
+    max-height: 150px;
+    overflow-y: auto;
+    margin-bottom: 10px;
+}
+
+#historyList li {
+    background: #0f172a;
+    margin: 5px 0;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.advice {
+    background: #0f172a;
+    padding: 10px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    border-left: 4px solid #facc15;
+}
